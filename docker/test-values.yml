@@ -20,12 +20,13 @@ proxyServer:
   enabled: true
   serverSettings: |-
     charset utf-8;
-  location: /static/ {
-    alias /static/;
-    expires 30d;
-    add_header Cache-Control "public, immutable";
-    access_log off;
-  }
+  locations: |
+    location /static/ {
+      alias /static/;
+      expires 30d;
+      add_header Cache-Control "public, immutable";
+      access_log off;
+     }
 
 lifecycle:
   enabled: true
