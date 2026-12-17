@@ -18,6 +18,8 @@ gateway:
 
 proxyServer:
   enabled: true
+  serverSettings: |-
+    charset utf-8;
   location: /static/ {
     alias /static/;
     expires 30d;
