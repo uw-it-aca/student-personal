@@ -16,6 +16,15 @@ gateway:
   hostnames:
     - personal.my.uw.edu
 
+proxyServer:
+  enabled: true
+  location: /static/ {
+    alias /static/;
+    expires 30d;
+    add_header Cache-Control "public, immutable";
+    access_log off;
+  }
+
 lifecycle:
   enabled: true
   preStop:
@@ -23,8 +32,6 @@ lifecycle:
 affinity:
   podsSpanNodes: true
 readiness:
-  enabled: true
-proxyServer:
   enabled: true
 securityPolicy:
   enabled: true

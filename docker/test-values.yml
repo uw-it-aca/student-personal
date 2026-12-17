@@ -16,6 +16,15 @@ gateway:
   hostnames:
     - test-personal.my.uw.edu
 
+proxyServer:
+  enabled: true
+  location: /static/ {
+    alias /static/;
+    expires 30d;
+    add_header Cache-Control "public, immutable";
+    access_log off;
+  }
+
 lifecycle:
   enabled: true
   preStop:
