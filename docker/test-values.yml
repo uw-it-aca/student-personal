@@ -24,6 +24,8 @@ affinity:
   podsSpanNodes: true
 readiness:
   enabled: true
+proxyServer:
+  enabled: true
 securityPolicy:
   enabled: true
 
