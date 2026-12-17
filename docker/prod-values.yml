@@ -28,6 +28,7 @@ proxyServer:
       access_log off;
      }
 
+
 lifecycle:
   enabled: true
   preStop:
